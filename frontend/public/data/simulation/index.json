@@ -8,9 +8,9 @@
     "currency": "EUR",
     "strategy_version": "1.0.0",
     "analysis_version": "1.0.0",
-    "latest_successful_update": "2026-12-04T11:12:20.138644+00:00",
+    "latest_successful_update": "2026-12-05T03:46:49.644767+00:00",
     "last_successful_analysis": null,
-    "last_attempt": "2026-12-04T11:12:20.138644+00:00",
+    "last_attempt": "2026-12-05T03:46:49.644767+00:00",
     "status": "awaiting_api_key",
     "transaction_fee_rate": 0.001,
     "return_basis": "Recorded cash dividends and split-adjusted quantities; taxes and additional execution costs excluded. Corporate-action coverage may be incomplete.",
@@ -35,7 +35,7 @@
       "fees": 0.0,
       "dividends": 0.0,
       "realized_pnl": 0.0,
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "portfolio_id": "strategy",
       "invested_value": 0.0,
       "equity": 10000.0,
@@ -48,7 +48,7 @@
         "fees": 0.0,
         "dividends": 0.0,
         "realized_pnl": 0.0,
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "portfolio_id": "strategy",
         "invested_value": 0.0,
         "equity": 10000.0,
@@ -94,7 +94,7 @@
           "current_price": 170.77999877929688,
           "price_date": "2026-12-03",
           "fx_to_eur": 1.0,
-          "fx_date": "2026-12-03",
+          "fx_date": "2026-12-04",
           "fx_source": "fx:EUR/EUR:identity",
           "market_value": 10035.8464347,
           "unrealized_pnl": 35.8464347,
@@ -104,35 +104,39 @@
           "thesis_status": "unknown",
           "last_assessment_date": null,
           "last_explanation": null,
-          "holding_days": 38,
+          "holding_days": 39,
           "realized_return_pct": 0.0
         }
       ],
       "fees": 9.99000999,
       "dividends": 0.0,
       "realized_pnl": 0.0,
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "portfolio_id": "vwce",
       "invested_value": 10035.8464347,
       "equity": 10035.8464347,
       "unrealized_pnl": 35.8464347,
       "cumulative_return_pct": 0.3584643469999982,
-      "stale_symbols": [],
-      "valuation_complete": true,
+      "stale_symbols": [
+        "VWCE.DE"
+      ],
+      "valuation_complete": false,
       "performance": {
         "cash": 0.0,
         "fees": 9.99000999,
         "dividends": 0.0,
         "realized_pnl": 0.0,
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "portfolio_id": "vwce",
         "invested_value": 10035.8464347,
         "equity": 10035.8464347,
         "unrealized_pnl": 35.8464347,
         "cumulative_return_pct": 0.3584643469999982,
-        "stale_symbols": [],
-        "valuation_complete": true,
-        "daily_return_pct": 0.4351949672577682,
+        "stale_symbols": [
+          "VWCE.DE"
+        ],
+        "valuation_complete": false,
+        "daily_return_pct": 0.0,
         "max_drawdown_pct": -7.1877894130359055,
         "annualized_return_pct": null
       }
@@ -1080,6 +1084,38 @@
       "stale_symbols": [],
       "valuation_complete": true,
       "daily_return_pct": 0.4351949672577682
+    },
+    {
+      "cash": 10000.0,
+      "fees": 0.0,
+      "dividends": 0.0,
+      "realized_pnl": 0.0,
+      "date": "2026-12-04",
+      "portfolio_id": "strategy",
+      "invested_value": 0.0,
+      "equity": 10000.0,
+      "unrealized_pnl": 0.0,
+      "cumulative_return_pct": 0.0,
+      "stale_symbols": [],
+      "valuation_complete": true,
+      "daily_return_pct": 0.0
+    },
+    {
+      "cash": 0.0,
+      "fees": 9.99000999,
+      "dividends": 0.0,
+      "realized_pnl": 0.0,
+      "date": "2026-12-04",
+      "portfolio_id": "vwce",
+      "invested_value": 10035.8464347,
+      "equity": 10035.8464347,
+      "unrealized_pnl": 35.8464347,
+      "cumulative_return_pct": 0.3584643469999982,
+      "stale_symbols": [
+        "VWCE.DE"
+      ],
+      "valuation_complete": false,
+      "daily_return_pct": 0.0
     }
   ],
   "transactions": [
@@ -1559,6 +1595,23 @@
       "metrics": null,
       "red_flag_ids": [],
       "assessment": null
+    },
+    {
+      "id": "decision:2026-12-04:portfolio",
+      "session": "2026-12-04",
+      "analysis_date": "2026-12-05T03:46:49.644767+00:00",
+      "symbol": null,
+      "action": "NO_ACTION",
+      "explanation": "No companies pass all reliable V1 entry conditions; uninvested capital remains cash.",
+      "model": "gemini-3-flash-preview",
+      "analysis_version": "2.0.0",
+      "strategy_version": "1.0.0",
+      "execution_status": "no_transaction",
+      "financial_as_of": null,
+      "market_cutoff": "2026-12-04",
+      "metrics": null,
+      "red_flag_ids": [],
+      "assessment": null
     }
   ],
   "ai_usage": [],
@@ -1795,6 +1848,14 @@
     },
     {
       "session": "2026-12-03",
+      "status": "not_needed",
+      "candidates": [],
+      "screened_count": 200,
+      "eligible_count": 0,
+      "message": "No companies pass all reliable V1 entry conditions; uninvested capital remains cash."
+    },
+    {
+      "session": "2026-12-04",
       "status": "not_needed",
       "candidates": [],
       "screened_count": 200,
