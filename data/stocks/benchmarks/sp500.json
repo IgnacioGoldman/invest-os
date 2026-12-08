@@ -5,7 +5,7 @@
   "market": "US",
   "source_url": "https://finance.yahoo.com/quote/%5EGSPC/history/",
   "return_basis": "price",
-  "fetched_at": "2026-12-08T00:03:22.432803+00:00",
+  "fetched_at": "2026-12-08T02:23:49.082226+00:00",
   "prices": [
     {
       "date": "2024-09-30",
