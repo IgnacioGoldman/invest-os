@@ -1,5 +1,5 @@
 {
-  "audited_on": "2026-12-08",
+  "audited_on": "2026-12-10",
   "symbol_count": 200,
   "symbols": [
     {
@@ -266,7 +266,8 @@
         "reason": null
       },
       "missing_inputs": {
-        "valuation.forward_pe": "Yahoo expected EPS per listed share in USD; estimate methodology is not independently verified."
+        "business_health.long_term_investments": "long_term_investments: SEC companyfacts did not include a usable public fact.",
+        "valuation.forward_pe": "Expected EPS implied by the stored forward P/E and its reference price; not an independently verified analyst estimate."
       },
       "not_meaningful": {}
     },
@@ -1480,11 +1481,11 @@
         "reason": null
       },
       "missing_inputs": {
-        "valuation.forward_pe": "Yahoo expected EPS per listed share in USD; estimate methodology is not independently verified."
+        "business_health.short_term_investments": "short_term_investments: SEC companyfacts did not include a usable public fact.",
+        "business_health.long_term_investments": "long_term_investments: SEC companyfacts did not include a usable public fact.",
+        "valuation.forward_pe": "Expected EPS implied by the stored forward P/E and its reference price; not an independently verified analyst estimate."
       },
-      "not_meaningful": {
-        "valuation.peg": "peg: Positive 3-year EPS CAGR was unavailable; PEG is not meaningful."
-      }
+      "not_meaningful": {}
     },
     {
       "ticker": "AVPT",
@@ -7088,20 +7089,16 @@
     },
     {
       "ticker": "NVDA",
-      "revenue_growth_observations": 67,
-      "latest_revenue_period": "FY2027 Q2",
+      "revenue_growth_observations": 68,
+      "latest_revenue_period": "FY2027 Q3",
       "revenue_momentum": {
         "label": "Accelerating",
-        "change": 5.65752741461381,
-        "recentMedian": 79.2210732570417,
-        "priorMedian": 73.56354584242789,
-        "latestChange": 20.623509697973077,
-        "latestMovement": "Improving",
+        "change": 28.38241146387287,
+        "recentMedian": 94.2206652962987,
+        "priorMedian": 65.83825383242583,
+        "latestChange": -2.637446682880096,
+        "latestMovement": "Steady",
         "points": [
-          {
-            "period": "FY2025 Q3",
-            "value": 93.6092715231788
-          },
           {
             "period": "FY2025 Q4",
             "value": 77.9441704745962
@@ -7129,6 +7126,10 @@
           {
             "period": "FY2027 Q2",
             "value": 105.85114348672529
+          },
+          {
+            "period": "FY2027 Q3",
+            "value": 103.2136968038452
           }
         ],
         "reason": null
