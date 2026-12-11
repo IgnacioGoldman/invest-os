@@ -70070,5 +70070,13 @@
     "low": 437.239990234375,
     "volume": 4457200.0,
     "source": "yfinance_history"
+  },
+  {
+    "date": "2026-12-10",
+    "close": 442.3699951171875,
+    "high": 461.0,
+    "low": 441.0299987792969,
+    "volume": 2571800.0,
+    "source": "yfinance_history"
   }
 ]
