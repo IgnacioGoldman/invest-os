@@ -1,5 +1,5 @@
 {
-  "audited_on": "2026-12-11",
+  "audited_on": "2026-12-12",
   "symbol_count": 200,
   "symbols": [
     {
@@ -665,20 +665,16 @@
     },
     {
       "ticker": "AMAT",
-      "revenue_growth_observations": 69,
-      "latest_revenue_period": "FY2026 Q3",
+      "revenue_growth_observations": 70,
+      "latest_revenue_period": "FY2026 Q4",
       "revenue_momentum": {
-        "label": "Steady",
-        "change": -2.207679652922887,
-        "recentMedian": 4.629706792246642,
+        "label": "Accelerating",
+        "change": 11.281245918720742,
+        "recentMedian": 18.11863236389027,
         "priorMedian": 6.837386445169529,
-        "latestChange": 13.420363319329837,
+        "latestChange": 28.24471538820952,
         "latestMovement": "Improving",
         "points": [
-          {
-            "period": "FY2024 Q4",
-            "value": 4.789528484307601
-          },
           {
             "period": "FY2025 Q1",
             "value": 6.843596242731474
@@ -706,12 +702,16 @@
           {
             "period": "FY2026 Q3",
             "value": 24.82881402355519
+          },
+          {
+            "period": "FY2026 Q4",
+            "value": 53.07352941176471
           }
         ],
         "reason": null
       },
       "missing_inputs": {
-        "valuation.forward_pe": "Yahoo expected EPS per listed share in USD; estimate methodology is not independently verified."
+        "valuation.forward_pe": "Expected EPS implied by the stored forward P/E and its reference price; not an independently verified analyst estimate."
       },
       "not_meaningful": {}
     },
@@ -2470,20 +2470,16 @@
     },
     {
       "ticker": "CIEN",
-      "revenue_growth_observations": 69,
-      "latest_revenue_period": "FY2026 Q3",
+      "revenue_growth_observations": 70,
+      "latest_revenue_period": "FY2026 Q4",
       "revenue_momentum": {
         "label": "Accelerating",
-        "change": 21.596990028542887,
+        "change": 13.126118253985723,
         "recentMedian": 35.06709145107315,
-        "priorMedian": 13.470101422530266,
-        "latestChange": -2.465490807220583,
-        "latestMovement": "Steady",
+        "priorMedian": 21.94097319708743,
+        "latestChange": -4.088123956227335,
+        "latestMovement": "Weakening",
         "points": [
-          {
-            "period": "FY2024 Q4",
-            "value": -0.4758797578015507
-          },
           {
             "period": "FY2025 Q1",
             "value": 3.3295461444393366
@@ -2511,6 +2507,10 @@
           {
             "period": "FY2026 Q3",
             "value": 37.04687198874843
+          },
+          {
+            "period": "FY2026 Q4",
+            "value": 32.95874803252109
           }
         ],
         "reason": null
