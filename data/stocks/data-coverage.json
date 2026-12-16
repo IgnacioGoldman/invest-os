@@ -1,5 +1,5 @@
 {
-  "audited_on": "2026-12-15",
+  "audited_on": "2026-12-16",
   "symbol_count": 200,
   "symbols": [
     {
@@ -7296,20 +7296,16 @@
     },
     {
       "ticker": "ORCL",
-      "revenue_growth_observations": 69,
-      "latest_revenue_period": "FY2027 Q1",
+      "revenue_growth_observations": 70,
+      "latest_revenue_period": "FY2027 Q2",
       "revenue_momentum": {
         "label": "Accelerating",
-        "change": 11.16859382490573,
-        "recentMedian": 21.143689188956458,
-        "priorMedian": 9.975095364050727,
-        "latestChange": 8.974729123126181,
+        "change": 13.892298297426688,
+        "recentMedian": 25.63105375051955,
+        "priorMedian": 11.73875545309286,
+        "latestChange": 7.951547141010863,
         "latestMovement": "Improving",
         "points": [
-          {
-            "period": "FY2025 Q2",
-            "value": 8.639208716482498
-          },
           {
             "period": "FY2025 Q3",
             "value": 6.400602409638554
@@ -7337,6 +7333,10 @@
           {
             "period": "FY2027 Q1",
             "value": 29.60605654562508
+          },
+          {
+            "period": "FY2027 Q2",
+            "value": 37.55760368663594
           }
         ],
         "reason": null
