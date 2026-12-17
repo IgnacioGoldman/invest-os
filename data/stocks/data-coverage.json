@@ -1,5 +1,5 @@
 {
-  "audited_on": "2026-12-16",
+  "audited_on": "2026-12-17",
   "symbol_count": 200,
   "symbols": [
     {
@@ -1435,20 +1435,16 @@
     },
     {
       "ticker": "AVGO",
-      "revenue_growth_observations": 34,
-      "latest_revenue_period": "FY2026 Q3",
+      "revenue_growth_observations": 35,
+      "latest_revenue_period": "FY2026 Q4",
       "revenue_momentum": {
         "label": "Accelerating",
-        "change": 15.30089418536119,
-        "recentMedian": 38.66945215789064,
+        "change": 43.3185175502265,
+        "recentMedian": 66.68707552275595,
         "priorMedian": 23.368557972529448,
-        "latestChange": 37.62635045900163,
+        "latestChange": 11.235802536669127,
         "latestMovement": "Improving",
         "points": [
-          {
-            "period": "FY2024 Q4",
-            "value": 51.19956966110812
-          },
           {
             "period": "FY2025 Q1",
             "value": 24.70529219964886
@@ -1476,6 +1472,10 @@
           {
             "period": "FY2026 Q3",
             "value": 85.50025075225676
+          },
+          {
+            "period": "FY2026 Q4",
+            "value": 96.73605328892589
           }
         ],
         "reason": null
