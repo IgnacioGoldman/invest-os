@@ -5,7 +5,7 @@
   "market": "US",
   "source_url": "https://finance.yahoo.com/quote/%5EGSPC/history/",
   "return_basis": "price",
-  "fetched_at": "2026-12-17T16:52:53.122936+00:00",
+  "fetched_at": "2026-12-17T17:59:31.432322+00:00",
   "prices": [
     {
       "date": "2024-10-08",
@@ -4409,10 +4409,10 @@
     },
     {
       "date": "2026-12-17",
-      "close": 7165.22998046875,
-      "high": 7168.419921875,
+      "close": 7174.080078125,
+      "high": 7177.10009765625,
       "low": 7055.47021484375,
-      "volume": 1230295000.0,
+      "volume": 1539126000.0,
       "source": "yfinance_history"
     }
   ]
