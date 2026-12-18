@@ -1,5 +1,5 @@
 {
-  "audited_on": "2026-12-17",
+  "audited_on": "2026-12-18",
   "symbol_count": 200,
   "symbols": [
     {
@@ -6647,20 +6647,16 @@
     },
     {
       "ticker": "MU",
-      "revenue_growth_observations": 65,
-      "latest_revenue_period": "FY2026 Q4",
+      "revenue_growth_observations": 66,
+      "latest_revenue_period": "FY2027 Q1",
       "revenue_momentum": {
         "label": "Accelerating",
-        "change": 228.8649738007777,
-        "recentMedian": 271.0013062183601,
+        "change": 313.8556328315871,
+        "recentMedian": 355.99196524916954,
         "priorMedian": 42.136332417582416,
-        "latestChange": 33.55094598991849,
-        "latestMovement": "Improving",
+        "latestChange": -12.998044413200716,
+        "latestMovement": "Weakening",
         "points": [
-          {
-            "period": "FY2025 Q1",
-            "value": 84.27845958527296
-          },
           {
             "period": "FY2025 Q2",
             "value": 38.27266483516483
@@ -6688,12 +6684,18 @@
           {
             "period": "FY2026 Q4",
             "value": 379.26646045072914
+          },
+          {
+            "period": "FY2027 Q1",
+            "value": 366.2684160375284
           }
         ],
         "reason": null
       },
       "missing_inputs": {
-        "valuation.forward_pe": "Yahoo expected EPS per listed share in USD; estimate methodology is not independently verified."
+        "business_health.short_term_investments": "short_term_investments: SEC companyfacts did not include a usable public fact.",
+        "business_health.long_term_investments": "long_term_investments: SEC companyfacts did not include a usable public fact.",
+        "valuation.forward_pe": "Expected EPS implied by the stored forward P/E and its reference price; not an independently verified analyst estimate."
       },
       "not_meaningful": {
         "business_health.eps_cagr_3y": "eps_cagr_3y: GAAP EPS turned positive from a loss-making comparison period (latest 74.33, comparison -5.34); 3-year GAAP EPS CAGR is not meaningful.",
@@ -9008,20 +9010,16 @@
     },
     {
       "ticker": "SNPS",
-      "revenue_growth_observations": 65,
-      "latest_revenue_period": "FY2026 Q3",
+      "revenue_growth_observations": 66,
+      "latest_revenue_period": "FY2026 Q4",
       "revenue_momentum": {
         "label": "Accelerating",
-        "change": 31.233851302841334,
+        "change": 29.96631912606799,
         "recentMedian": 42.11920510872472,
-        "priorMedian": 10.885353805883387,
-        "latestChange": 0.4968112556812656,
-        "latestMovement": "Steady",
+        "priorMedian": 12.15288598265673,
+        "latestChange": -26.513278316814237,
+        "latestMovement": "Weakening",
         "points": [
-          {
-            "period": "FY2024 Q4",
-            "value": 11.490047247378495
-          },
           {
             "period": "FY2025 Q1",
             "value": -3.6846065722516843
@@ -9049,6 +9047,10 @@
           {
             "period": "FY2026 Q3",
             "value": 42.367610736565354
+          },
+          {
+            "period": "FY2026 Q4",
+            "value": 15.854332419751117
           }
         ],
         "reason": null
@@ -9057,7 +9059,9 @@
         "business_health.long_term_investments": "long_term_investments: SEC companyfacts did not include a usable public fact.",
         "valuation.forward_pe": "Expected EPS implied by the stored forward P/E and its reference price; not an independently verified analyst estimate."
       },
-      "not_meaningful": {}
+      "not_meaningful": {
+        "valuation.peg": "peg: Positive 3-year EPS CAGR was unavailable; PEG is not meaningful."
+      }
     },
     {
       "ticker": "SPGI",
