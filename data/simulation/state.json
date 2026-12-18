@@ -8,9 +8,9 @@
     "currency": "EUR",
     "strategy_version": "1.0.0",
     "analysis_version": "1.0.0",
-    "latest_successful_update": "2026-12-17T02:43:15.906743+00:00",
+    "latest_successful_update": "2026-12-18T01:39:53.978601+00:00",
     "last_successful_analysis": null,
-    "last_attempt": "2026-12-17T02:43:15.906743+00:00",
+    "last_attempt": "2026-12-18T01:39:53.978601+00:00",
     "status": "awaiting_api_key",
     "transaction_fee_rate": 0.001,
     "return_basis": "Recorded cash dividends and split-adjusted quantities; taxes and additional execution costs excluded. Corporate-action coverage may be incomplete.",
@@ -98144,6 +98144,21 @@
         "fx_to_eur": 1.0,
         "fx_date": "2026-12-15",
         "fx_source": "fx:EUR/EUR:identity"
+      },
+      "2026-12-16": {
+        "date": "2026-12-16",
+        "close": 161.67999267578125,
+        "currency": "EUR",
+        "source": "yfinance:history:VWCE.DE:Close:auto_adjust=False:as_traded",
+        "close_timestamp": "2026-12-16T16:30:00+00:00",
+        "split_ratio": 1.0,
+        "dividend": 0.0,
+        "corporate_actions_available": true,
+        "unsupported_action": false,
+        "observed_at": "2026-12-18T01:39:52.213705+00:00",
+        "fx_to_eur": 1.0,
+        "fx_date": "2026-12-16",
+        "fx_source": "fx:EUR/EUR:identity"
       }
     },
     "SPY": {
@@ -98925,6 +98940,11 @@
       "2026-12-16": {
         "rate": 0.93423,
         "date": "2026-12-16",
+        "source": "frankfurter:historical:USD/EUR"
+      },
+      "2026-12-17": {
+        "rate": 0.93362,
+        "date": "2026-12-17",
         "source": "frankfurter:historical:USD/EUR"
       }
     }
