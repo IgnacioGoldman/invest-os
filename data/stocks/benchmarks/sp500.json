@@ -5,32 +5,8 @@
   "market": "US",
   "source_url": "https://finance.yahoo.com/quote/%5EGSPC/history/",
   "return_basis": "price",
-  "fetched_at": "2026-12-21T05:57:52.823910+00:00",
+  "fetched_at": "2026-12-21T18:01:17.739887+00:00",
   "prices": [
-    {
-      "date": "2024-10-09",
-      "close": 5792.0400390625,
-      "high": 5796.7998046875,
-      "low": 5745.02001953125,
-      "volume": 3650340000.0,
-      "source": "yfinance_history"
-    },
-    {
-      "date": "2024-10-10",
-      "close": 5780.0498046875,
-      "high": 5795.02978515625,
-      "low": 5764.759765625,
-      "volume": 3208790000.0,
-      "source": "yfinance_history"
-    },
-    {
-      "date": "2024-10-11",
-      "close": 5815.02978515625,
-      "high": 5822.1298828125,
-      "low": 5775.08984375,
-      "volume": 3208720000.0,
-      "source": "yfinance_history"
-    },
     {
       "date": "2024-10-14",
       "close": 5859.85009765625,
@@ -4413,6 +4389,14 @@
       "high": 7317.1298828125,
       "low": 7181.06005859375,
       "volume": 8882850000.0,
+      "source": "yfinance_history"
+    },
+    {
+      "date": "2026-12-21",
+      "close": 7341.330078125,
+      "high": 7366.669921875,
+      "low": 7316.6201171875,
+      "volume": 1253387000.0,
       "source": "yfinance_history"
     }
   ]
