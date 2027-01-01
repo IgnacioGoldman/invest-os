@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "refreshed_at": "2026-12-31T18:05:32.699711Z",
+  "refreshed_at": "2027-01-01T01:29:25.554799Z",
   "market_as_of": "2026-12-31",
   "market_date_counts": {
     "2026-12-30": 2,
     "2026-12-31": 198
   },
-  "source": "github_actions_static_export",
+  "source": "github_actions_price_refresh",
   "stock_count": 200,
   "tickers": [
     "AAOI",
